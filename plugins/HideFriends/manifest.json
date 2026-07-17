@@ -1,0 +1,14 @@
+{
+  "name": "HideFriends",
+  "description": "Hide messages from selected users locally.",
+  "authors": [
+    {
+      "name": "MYSTRAVIL",
+      "id": "319928470849454080"
+    }
+  ],
+  "main": "src/index.tsx",
+  "vendetta": {
+    "icon": "ic_friend_wave_24px"
+  }
+}
